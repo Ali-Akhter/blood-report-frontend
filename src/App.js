@@ -19,7 +19,7 @@ function App() {
     setAiText("");
 
     try {
-      const res = await axios.post("http://127.0.0.1:8000/predict/", form);
+      const res = await axios.post("https://blood-report-backend.onrender.com/predict/", form);
 
       setResult(res.data.result);
       setAiText(res.data.ai_report);   
